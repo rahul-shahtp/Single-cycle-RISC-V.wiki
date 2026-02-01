@@ -43,7 +43,7 @@
 </code></pre>
 <hr>
 <h2>Architecture Overview</h2>
-<pre><code>                           ┌─────────────┐
+<pre><code>                        ┌─────────────┐
           ┌────────────►│  Instruction│
           │             │   Memory    │──► instruction[31:0]
           │             └─────────────┘            │
